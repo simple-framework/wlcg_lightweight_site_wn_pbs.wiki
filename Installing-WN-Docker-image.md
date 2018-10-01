@@ -3,16 +3,15 @@
 ## GRID CERTIFICATES
 * Request, download and import the certificate host machine at https://ca.cern.ch
 ```
-sudo mkdir ~/wlcg_lightweight_site_ce_cream/yaim/ce-config/CE/host-certificates
+sudo mkdir ~/wlcg_lightweight_site_wn_pbs/yaim/wn-config/host-certificates
 
-sudo openssl pkcs12 -in YOURWN.p12 -clcerts -nokeys -out ~/wlcg_lightweight_site_ce_cream/yaim/-config/CE/host-certificates/hostcert.pem
+sudo openssl pkcs12 -in YOURWN.p12 -clcerts -nokeys -out ~/wlcg_lightweight_site_wn_pbs/yaim/wn-config/host-certificates/hostcert.pem
 
-chmod -R 744 ./ce-config/
+chmod -R 744 ./wn-config/
 
-sudo chmod 0600
-wlcg_lightweight_site_ce_cream/yaim/ce-config/CE/host-certificates/host*
+sudo chmod 0600 ~/wlcg_lightweight_site_wn_pbs/yaim/wn-config/host-certificates/host*
 ```
-* Now follow the Steps: https://github.com/WLCG-Lightweight-Sites/wlcg_lightweight_site_ce_cream/tree/master/yaim
+* Now follow the Steps: https://github.com/WLCG-Lightweight-Sites/wlcg_lightweight_site_wn_pbs/tree/master/yaim
 
 ## DOCKER SERVICE
 
