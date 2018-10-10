@@ -41,3 +41,13 @@ shutdown -r now
 sudo docker swarm join --token YOUR-TOKEN CREAMIPADDRES:2377
 ```
 Ref:https://docs.docker.com/engine/swarm/#whats-next
+
+## Testing
+
+```
+ssh wn-simple10
+
+su - dteam001
+ssh ce-simple01
+
+```
